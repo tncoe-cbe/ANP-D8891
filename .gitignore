@@ -1,0 +1,13 @@
+# Never publish trainer material or secrets in this public repo
+*answer*key*
+*KEY.xlsx
+trainer-only/
+session-plan*.md
+slido*.md
+roster*.csv
+variant_summary.csv
+.env
+*.env
+.DS_Store
+~$*
+__pycache__/
