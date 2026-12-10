@@ -1,5 +1,7 @@
 # Day 00 — Orientation, GitHub Setup & Track Selection
 
+**Start here:** [Git & GitHub basics](git-github-basics.md) — concepts, terms and commands (read after the session; Slido tomorrow).
+
 ## Rules
 - Push to **your** repo every working day before the next session. No push = task not submitted.
 - Every day folder needs a `README.md`: what I did · what I learned · where I got stuck · insights.
