@@ -5,7 +5,7 @@
 | | Company | Use | BRD | Data |
 |---|---|---|---|---|
 | BRD-A | UrbanBasket Supermarkets | Guided practice in every session | [brd/BRD-A_UrbanBasket_Supermarkets](brd/BRD-A_UrbanBasket_Supermarkets.md) | [`datasets/brd-a/UrbanBasket_Raw_Data.xlsx`](datasets/brd-a/) |
-| BRD-B | GreenLeaf FMCG Distributors | Your home tasks + module project | [brd/BRD-B_GreenLeaf_FMCG_Distributors](brd/BRD-B_GreenLeaf_FMCG_Distributors.md) | `datasets/brd-b/GreenLeaf_<your roll no>.xlsx` |
+| BRD-B | GreenLeaf FMCG Distributors (6 business types) | Your home tasks + module project | Your type's BRD in [brd/greenleaf-by-type](brd/greenleaf-by-type/) | `datasets/brd-b/GreenLeaf_<your dataset ID>.xlsx` (ID in the trainer's sheet) |
 
 Word versions of both BRDs are in [`brd/`](brd/).
 
