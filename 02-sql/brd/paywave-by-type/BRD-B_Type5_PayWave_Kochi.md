@@ -354,14 +354,14 @@ treatment of each with the business owner before analysis.
 
 # 15. Deliverables and Timeline
 
-| **Milestone** | **Deliverable**                                                          | **Due**     |
-|---------------|--------------------------------------------------------------------------|-------------|
-| M1            | Schema designed (BR-01)                                                  | Day 7 home  |
-| M2            | Data loaded and audited (BR-02 – BR-04)                                  | Day 8 home  |
-| M3            | KPIs (BR-05)                                                             | Day 9 home  |
-| M4            | Joins: merchants, banks, campaigns (BR-06 – BR-08)                       | Day 10 home |
-| M5            | Window functions (BR-09)                                                 | Day 11 home |
-| M6            | Final pack: Q1–Q7, views, documentation (BR-10 – BR-12 + one Could item) | Day 14      |
+| **Milestone** | **Deliverable**                                                          | **Due**         |
+|---------------|--------------------------------------------------------------------------|-----------------|
+| M1            | Business understanding: story and table diagram                          | Day 7 (weekend) |
+| M2            | Tables created and data loaded (BR-01, BR-02)                            | Day 8 home      |
+| M3            | Data-quality audit and KPIs (BR-03 – BR-05)                              | Day 9 home      |
+| M4            | Joins: merchants, banks, campaigns (BR-06 – BR-08)                       | Day 10 home     |
+| M5            | Window functions (BR-09)                                                 | Day 11 home     |
+| M6            | Final pack: Q1–Q7, views, documentation (BR-10 – BR-12 + one Could item) | Day 14          |
 
 # 16. Acceptance and Sign-off
 
@@ -392,14 +392,14 @@ treatment of each with the business owner before analysis.
 This appendix is not part of the client document. It maps the
 requirements to the training schedule.
 
-| **Day** | **Work on**                           | **Submit to (your repo)** |
-|---------|---------------------------------------|---------------------------|
-| 7       | BR-01 — write CREATE TABLE statements | 02-sql/day-07/            |
-| 8       | BR-02 – BR-04 — load and audit        | 02-sql/day-08/            |
-| 9       | BR-05 — aggregations                  | 02-sql/day-09/            |
-| 10      | BR-06 – BR-08 — joins                 | 02-sql/day-10/            |
-| 11      | BR-09 — window functions              | 02-sql/day-11/            |
-| 12–14   | BR-10 – BR-12 + track item            | 02-sql/project/           |
+| **Day** | **Work on**                                            | **Submit to (your repo)** |
+|---------|--------------------------------------------------------|---------------------------|
+| 7       | Weekend: concepts, PayWave story, table diagram        | 02-sql/day-07/            |
+| 8       | BR-01, BR-02 — create tables, load data, first queries | 02-sql/day-08/            |
+| 9       | BR-03 – BR-05 — data-quality audit and KPIs            | 02-sql/day-09/            |
+| 10      | BR-06 – BR-08 — joins                                  | 02-sql/day-10/            |
+| 11      | BR-09 — window functions                               | 02-sql/day-11/            |
+| 12–14   | BR-10 – BR-12 + track item                             | 02-sql/project/           |
 
 **Career-track extension:** deliver the Could-have requirement that
 matches your track — Data Analyst → BR-13 · AI/ML Engineer → BR-14 · SQL
