@@ -18,7 +18,7 @@ Course repository for trainees: BRDs, datasets, daily pre-reads and home tasks. 
 |---|---|---|---|---|---|
 | 0 | [Orientation & GitHub](00-orientation/) | — | — | — | Released |
 | 1 | [Advanced Excel](01-excel/) | Retail & FMCG | UrbanBasket Supermarkets | GreenLeaf FMCG Distributors | Released |
-| 2 | SQL with MySQL | Banking & Fintech | TrustBank | PayWave Digital Wallet | Coming next |
+| 2 | [SQL with MySQL](02-sql/) | Banking & Fintech | TrustBank | PayWave Digital Wallet | Released |
 | 3 | Statistics + Linear Algebra | Insurance | SecureLife | AutoShield | |
 | 4 | Power BI | Logistics & Supply Chain | SwiftShip Couriers | ColdRoute Foods | |
 | 5 | Python for Data & AI | HR & Talent | TalentGrid | JobPulse | |

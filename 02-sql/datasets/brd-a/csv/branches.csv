@@ -1,0 +1,13 @@
+branch_id,branch_name,city,state,ifsc_code,opened_on,branch_manager
+TB-B01,TrustBank Anna Nagar,Chennai,Tamil Nadu,TRBK0000001,2017-07-01,Kavya Kumar
+TB-B02,TrustBank T Nagar,Chennai,Tamil Nadu,TRBK0000002,2003-09-01,Deepa Naidu
+TB-B03,TrustBank Velachery,Chennai,Tamil Nadu,TRBK0000003,2013-03-01,Priya Kamath
+TB-B04,TrustBank RS Puram,Coimbatore,Tamil Nadu,TRBK0000004,2013-02-01,Deepak Srinivasan
+TB-B05,TrustBank Gandhipuram,Coimbatore,Tamil Nadu,TRBK0000005,2002-03-01,Suresh Khan
+TB-B06,TrustBank KK Nagar,Madurai,Tamil Nadu,TRBK0000006,2005-12-01,Anjali Sharma
+TB-B07,TrustBank Jayanagar,Bengaluru,Karnataka,TRBK0000007,1999-05-01,Varun Varma
+TB-B08,TrustBank Whitefield,Bengaluru,Karnataka,TRBK0000008,2003-09-01,Priya Krishnan
+TB-B09,TrustBank Ameerpet,Hyderabad,Telangana,TRBK0000009,2017-07-01,Harini Subramanian
+TB-B10,TrustBank Madhapur,Hyderabad,Telangana,TRBK0000010,2007-03-01,Deepa Mathew
+TB-B11,TrustBank MG Road,Kochi,Kerala,TRBK0000011,2013-05-01,Anitha Das
+TB-B12,TrustBank Thillai Nagar,Tiruchirappalli,Tamil Nadu,TRBK0000012,2013-05-01,Lakshmi Bhat
